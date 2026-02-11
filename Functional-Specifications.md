@@ -1,0 +1,3 @@
+The functional specifications define the behaviors, system requirements, and operational objectives of the local energy market simulation. This simulation is designed to model the production, consumption, and redistribution of energy across municipalities such as Horten and Sandefjord. By representing buildings as dynamic energy producers and consumers, the system provides a real-time visualization of energy flows and supports experimentation with different operational parameters.
+
+The following sections outline the essential functions necessary to simulate realistic local energy markets, ensuring that the model is flexible, extensible, and grounded in real-world constraints. These specifications guide both the architectural design and implementation of the simulation.
