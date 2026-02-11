@@ -32,3 +32,47 @@ Even buildings without production capacity can participate in the system by rece
 </table>
 
   <img src="https://raw.githubusercontent.com/Mystodan/local-energy-markets-master/main/wiki-images/1459fe7f-e6f5-4458-ba0d-49d6b066f3fc.jpg" >
+
+
+# User interaction and control
+The simulation must support interactive experimentation, enabling users to explore different scenarios, test model sensitivity, and observe the resulting energy dynamics.
+## Controls
+The user may interact with the simulation to change certain parameters and control it:
+
+<table>
+  <tr>
+    <th colspan="2" align="left">Simulation control</th>
+  </tr>
+
+  <tr>
+    <td><b>Environment</b></td>
+    <td>
+      Adjust parameters of the simulation environment 
+      (e.g. number of buildings, efficiency rates, time speed, etc.)
+    </td>
+  </tr>
+
+  <tr>
+    <td><b>State controls</b></td>
+    <td>
+      Start, pause and reset the state of simulation.
+    </td>
+  </tr>
+
+  <tr>
+    <td><b>Map control</b></td>
+    <td>
+      Switch between simulating Sandefjord and Horten.
+    </td>
+  </tr>
+
+  <tr>
+    <td><b>Map statistics</b></td>
+    <td>
+      View real-time statistics on relevant city on:
+      total production, consumption and efficiency.
+    </td>
+  </tr>
+</table>
+
+
