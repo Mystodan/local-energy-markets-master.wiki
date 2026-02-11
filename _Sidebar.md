@@ -1,4 +1,5 @@
-[Home](Home)<br>
-[Functional Specifications](Functional-Specifications)
 
+[Home](Home)
+
+[Functional Specifications](Functional-Specifications)
 
