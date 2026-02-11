@@ -23,7 +23,7 @@ Even buildings without production capacity can participate in the system by rece
   </tr>
   <tr>
     <td>Balance Tracking</td>
-    <td>The system continuously tracks the buildings energy\ balance, comparing their consumption over production to determine their surplus or shortage. </td>
+    <td>The system continuously tracks the buildings energy balance, comparing their consumption over production to determine their surplus or shortage. </td>
   </tr>
   <tr>
     <td>Dynamic Parameter Adjustment</td>
