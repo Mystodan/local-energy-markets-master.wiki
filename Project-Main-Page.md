@@ -1,0 +1,3 @@
+Local energy markets (LEMs) provide a potential solution by enabling decentralized coordination of production, consumption, and redistribution between buildings. Through simulation, municipalities can explore how surplus energy from one facility (e.g., schools during holidays) could be used to supply other facilities experiencing shortages (e.g., nursing homes during extreme weather events). 
+
+This project focuses on developing a prototype simulation environment that models energy production and consumption patterns across municipal buildings. The simulation provides a controlled, modular, and extensible framework for exploring how energy resources can be shared dynamically within a local smart grid.
