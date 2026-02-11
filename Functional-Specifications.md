@@ -30,3 +30,5 @@ Even buildings without production capacity can participate in the system by rece
     <td> The Buildings Properties stay the same yet the amount of energy produced vs consumed changes dynamically based on certain conditions, in real time as the simulation runs. </td>
   </tr>
 </table>
+
+  <img src="https://raw.githubusercontent.com/Mystodan/local-energy-markets-master/main/wiki-images/1459fe7f-e6f5-4458-ba0d-49d6b066f3fc.jpg" >
