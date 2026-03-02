@@ -114,8 +114,8 @@ The simulation has to be visualized in a certain way to cut away unnecessary inf
 Taking that all into account, an interface like the used in Hybrid Toyota cars was in recommendation by our supervisor, and we were in agreement for how it fit our goals. Thus inpiring our own design.
 
 
-<img src="https://toyotacanada.scene7.com/is/image/toyotacanada/Corolla-Hybrid-Battery" width="700" alt="toyota inspirational image"/>
-
+<img src="https://toyotacanada.scene7.com/is/image/toyotacanada/Corolla-Hybrid-Battery" width="700" alt="toyota inspirational image"/><br>
+https://toyotacanada.scene7.com/is/image/toyotacanada/Corolla-Hybrid-Battery
 # Data management functionality
 Due to uncertainty regarding dataset availability, the simulation has to be designed to operate with either real or mock data.
 
