@@ -1,1 +1,0 @@
-https://toyotacanada.scene7.com/is/image/toyotacanada/Corolla-Hybrid-Battery
