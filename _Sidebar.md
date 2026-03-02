@@ -3,3 +3,4 @@
 
 [Functional Specifications](Functional-Specifications)
 
+[Technical Specifications](Technical-Specifications)
