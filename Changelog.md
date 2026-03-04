@@ -24,3 +24,4 @@
 
 04.03.2026
 + Completed WIKI page for - System Architecture
++ Reformat Navigation bar
