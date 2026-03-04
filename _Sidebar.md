@@ -6,3 +6,7 @@
 [Technical Specifications](Technical-Specifications)
 
 [System Architecture](System-Architecture)
+
+...
+
+[Changelog](Changelog)
