@@ -25,3 +25,12 @@
 04.03.2026
 + Completed WIKI page for - System Architecture
 + Reformat Navigation bar
+
+09.03.2026
++ Restructure of goals - Meeting with Supervisor for changes.
++ Restructure of old project code - format to fit new goals.
+
+11.03.2026
++ Added abbreviations to typst template
++ Teformat to old text
++ Sent out Mails to key people in project for interview
